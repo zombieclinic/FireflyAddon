@@ -1,0 +1,40 @@
+{
+	"format_version": "1.8.0",
+	"render_controllers": {
+		"controller.render.endermask": {
+			"geometry": "geometry.default",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"texture.default"
+			],
+			"part_visibility": [
+				{
+					"*": false,
+					"head": "query.is_item_name_any('slot.armor.head', 0, 'zombie:enderzombie_mask')",
+					"cape": "query.is_item_name_any('slot.armor.head', 0, 'zombie:enderzombie_mask')"
+				}
+			]
+		},
+		"controller.render.endercape": {
+			"geometry": "geometry.default",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"texture.default"
+			],
+			"part_visibility": [
+				{
+					"*": false,
+					"cape": "query.is_item_name_any('slot.weapon.offhand', 0, 'zombie:enderzombie_cape')"
+				}
+			]
+		}
+	}
+}
